@@ -1,38 +1,27 @@
-# Phishing Awareness Training
+# CodeAlpha - Network Traffic Analyzer
 
-## Internship
-CodeAlpha Cyber Security Internship
+## Project Title
+Basic Network Sniffer
 
-## Task
-Task 2 – Phishing Awareness Training
+## Objective
+To understand network traffic, packet structure, and communication protocols.
+
+## Programming Language
+Python
 
 ## Project Description
-This project is a presentation designed to educate users about phishing attacks, fake emails, fake websites and social engineering.
+This project focuses on learning the fundamentals of network communication and understanding how data travels between devices.
 
-## Objectives
-- Understand phishing attacks.
-- Identify suspicious emails and websites.
-- Learn online safety practices.
-- Improve cybersecurity awareness.
+## Key Learning Areas
+- Network packet structure
+- Source and destination IP addresses
+- Network protocols
+- Packet information
+- Network communication
 
-## Project Features
-- Phishing introduction
-- Types of phishing
-- Fake email and website examples
-- Social engineering awareness
-- Safety tips
-- Interactive quiz
+## Tools and Technologies
+- Python
+- Scapy or Socket (planned)
 
-## Tools Used
-- Microsoft PowerPoint
-- GitHub
-
-## Project Files
-- Presentation.pptx
-- README.md
-
-## Author
-Badisa Udaya Sri
-
-## Company
-CodeAlpha
+## Conclusion
+This project provides an introduction to network traffic and packet communication.
